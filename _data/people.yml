@@ -1,0 +1,62 @@
+# People. The PI appears first with a full profile; members and alumni as cards.
+pi:
+  name: Gizeaddis L. Simegn, PhD
+  role: Principal Investigator
+  title: Instructor, Division of MR Research, Russell H. Morgan Department of Radiology and Radiological Science, Johns Hopkins University School of Medicine
+  photo: gizeaddis-simegn.jpg
+  email: gsimegn1@jh.edu
+  bio:
+    - >-
+      Dr. Simegn develops magnetic resonance spectroscopy (MRS) and quantitative MRI methods
+      that make brain neurochemistry measurable reliably and reproducibly in research and
+      clinical settings. His work spans edited MRS pulse-sequence development on Siemens
+      platforms, prospective motion and real-time frequency correction, quantitative
+      relaxometry and water relaxation atlases, and physics-informed, AI-driven spectral
+      analysis, including noninvasive measurement of brain ketones. He also disseminates
+      the group's edited MRS sequences, which are in use at more than 100 research sites
+      worldwide.
+    - >-
+      He received his PhD in Biomedical Engineering from the University of Cape Town, where
+      he developed real-time motion- and shim-corrected CEST MRI, with a research visit to
+      the Athinoula A. Martinos Center for Biomedical Imaging at Massachusetts General
+      Hospital. Before moving to Johns Hopkins in 2023, he was an Associate Professor at
+      Jimma University, Ethiopia, where he led the AI and Biomedical Imaging Research Lab
+      and mentored 18 graduate and undergraduate trainees.
+  education:
+    - degree: PhD, Biomedical Engineering
+      place: University of Cape Town, South Africa
+      year: "2019"
+    - degree: MSc, Biomedical Engineering
+      place: Addis Ababa University, Ethiopia
+      year: "2015"
+    - degree: BSc, Electrical Engineering
+      place: Jimma University, Ethiopia
+      year: "2010"
+  appointments:
+    - role: Instructor, Radiology and Radiological Science
+      place: Johns Hopkins University School of Medicine
+      years: 2025–present
+    - role: Research Associate and Postdoctoral Fellow (mentor Richard Edden)
+      place: Johns Hopkins University School of Medicine
+      years: 2023–2025
+    - role: Assistant, then Associate Professor of Biomedical Engineering
+      place: Jimma University, Ethiopia
+      years: 2019–2023
+  honors:
+    - year: "2026"
+      text: LSRI High-Impact Individual Award, Johns Hopkins University
+    - year: "2025"
+      text: Top-5 abstract, ISMRM MRS Study Group
+    - year: "2021"
+      text: Best Researcher, Best Instructor and Best Innovator Awards, Jimma University
+    - year: "2018"
+      text: ISMRM Magna Cum Laude Merit Award
+
+# Current lab members. Example entry:
+# - name: Jane Doe
+#   role: Postdoctoral Fellow
+#   photo: jane-doe.jpg        # in assets/img/people/
+#   focus: Deep-learning quantification of edited MRS
+members: []
+
+alumni: []

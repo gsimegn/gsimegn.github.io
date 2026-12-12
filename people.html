@@ -1,0 +1,91 @@
+---
+layout: default
+title: People
+permalink: /people/
+eyebrow: People
+lede: The team behind the OptimAddis MRS Lab.
+---
+{%- assign pi = site.data.people.pi -%}
+{%- assign lab = site.data.lab -%}
+{% include page-hero.html %}
+
+<section class="section section-light">
+  <div class="container pi-profile">
+    <div class="pi-photo">
+      <img src="{{ '/assets/img/people/' | append: pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}" width="800" height="1000">
+      <ul class="pi-links">
+        <li><a href="mailto:{{ pi.email }}">{% include icon.html name="mail" %}Email</a></li>
+        <li><a href="{{ lab.links.scholar }}">{% include icon.html name="scholar" %}Scholar</a></li>
+        <li><a href="{{ lab.links.orcid }}">{% include icon.html name="orcid" %}ORCID</a></li>
+        <li><a href="{{ lab.links.github }}">{% include icon.html name="github" %}GitHub</a></li>
+      </ul>
+    </div>
+    <div class="pi-body">
+      <p class="eyebrow">{{ pi.role }}</p>
+      <h2>{{ pi.name }}</h2>
+      <p class="pi-title">{{ pi.title }}</p>
+      <div class="pi-bio">
+        {%- for para in pi.bio %}
+        <p>{{ para }}</p>
+        {%- endfor %}
+      </div>
+      <div class="pi-facts">
+        <div>
+          <h3 class="mini-heading">Education</h3>
+          <ul class="fact-list">
+            {%- for e in pi.education %}
+            <li><span class="fact-year">{{ e.year }}</span><span><strong>{{ e.degree }}</strong><br>{{ e.place }}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <div>
+          <h3 class="mini-heading">Appointments</h3>
+          <ul class="fact-list">
+            {%- for a in pi.appointments %}
+            <li><span class="fact-year">{{ a.years }}</span><span><strong>{{ a.role }}</strong><br>{{ a.place }}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <div>
+          <h3 class="mini-heading">Selected honors</h3>
+          <ul class="fact-list">
+            {%- for h in pi.honors %}
+            <li><span class="fact-year">{{ h.year }}</span><span>{{ h.text }}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{%- if site.data.people.members.size > 0 %}
+<section class="section section-white">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Team</p><h2>Lab members</h2></div>
+    <div class="member-grid">
+      {%- for m in site.data.people.members %}
+      <article class="member-card">
+        {%- if m.photo %}<img src="{{ '/assets/img/people/' | append: m.photo | relative_url }}" alt="Portrait of {{ m.name }}" loading="lazy">{% endif %}
+        <h3>{{ m.name }}</h3>
+        <p class="member-role">{{ m.role }}</p>
+        {%- if m.focus %}<p>{{ m.focus }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if site.data.people.alumni.size > 0 %}
+<section class="section section-light">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Alumni</p><h2>Former members</h2></div>
+    <ul class="news-list">
+      {%- for a in site.data.people.alumni %}
+      <li><span>{{ a.years }}</span><span><strong>{{ a.name }}</strong>, {{ a.role }}{% if a.now %}. Now: {{ a.now }}{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}

@@ -1,0 +1,60 @@
+---
+layout: default
+title: Software & Sequences
+permalink: /software/
+eyebrow: Software & sequences
+lede: >-
+  Pulse sequences and analysis code we develop and share with the MRS community.
+---
+{% include page-hero.html %}
+
+{%- assign featured = site.data.software | where: "featured", true | first -%}
+<section class="section section-dark soft-page-seq">
+  <div class="container">
+    <div class="seq-banner">
+      <div>
+        <p class="eyebrow">{{ featured.language }}</p>
+        <h2>{{ featured.name }}</h2>
+        <p class="seq-banner-text">{{ featured.description }}</p>
+      </div>
+      <a class="btn btn-primary" href="{{ featured.link }}">{% include icon.html name="mail" %} {{ featured.link_label }}</a>
+    </div>
+    <div class="seq-grid">
+      {%- for q in site.data.sequences %}
+      <article class="seq-card">
+        <h3>{{ q.name }}</h3>
+        <p>{{ q.summary }}</p>
+        <dl class="seq-meta">
+          <dt>Platform</dt>
+          <dd{% if q.platform == 'To be added' %} class="is-placeholder"{% endif %}>{{ q.platform }}</dd>
+        </dl>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Code</p>
+      <h2>Analysis and design tools</h2>
+    </div>
+    <div class="tool-grid">
+      {%- for s in site.data.software %}
+      {%- if s.featured %}{% continue %}{% endif %}
+      <article class="tool-card{% if s.placeholder %} is-placeholder{% endif %}">
+        <div class="tool-top">
+          <span class="tool-lang">{{ s.language }}</span>
+          {%- if s.placeholder %}<span class="tool-soon">Coming soon</span>{% endif %}
+        </div>
+        <h3>{{ s.name }}</h3>
+        <p>{{ s.description }}</p>
+        {%- if s.link %}
+        <a class="tool-link" href="{{ s.link }}">{% include icon.html name="github" %}{{ s.link_label }}</a>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,66 @@
+---
+layout: default
+title: Research
+permalink: /research/
+eyebrow: Research
+lede: >-
+  We build MR spectroscopy methods end to end: the spin physics and pulse sequences, the
+  corrections that keep data clean, the software that quantifies it, and the studies that
+  bring it to patients.
+---
+{% include page-hero.html %}
+
+<nav class="theme-nav" aria-label="Research themes">
+  <div class="container theme-nav-inner">
+    {%- for theme in site.data.research %}
+    <a href="#{{ theme.id }}">{{ theme.title }}</a>
+    {%- endfor %}
+  </div>
+</nav>
+
+{%- capture pi_bold -%}<strong>{{ site.data.lab.pi_cite }}</strong>{%- endcapture -%}
+{%- for theme in site.data.research %}
+<section class="theme-section{% cycle '', ' is-flipped' %}{% unless theme.figures %} no-figure{% endunless %}" id="{{ theme.id }}">
+  <div class="container theme-layout">
+    {%- if theme.figures %}
+    <div class="theme-figures">
+      {%- for fig in theme.figures %}
+      <figure class="theme-figure{% if fig.light %} is-light{% endif %}">
+        <img src="{{ '/assets/img/research/' | append: fig.file | relative_url }}" alt="{{ fig.caption | strip }}" loading="lazy">
+        <figcaption>{{ fig.caption }}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    <div class="theme-text">
+      <div class="theme-main">
+        <div class="theme-head">
+          <span class="theme-icon">{% include icon.html name=theme.icon %}</span>
+          <span class="theme-num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        </div>
+        <h2>{{ theme.title }}</h2>
+        <div class="theme-details">{{ theme.details | markdownify }}</div>
+      </div>
+      <div class="theme-aside">
+        <h3 class="mini-heading">Methods</h3>
+        <ul class="chips">
+          {%- for m in theme.methods %}<li>{{ m }}</li>{% endfor %}
+        </ul>
+        {%- if theme.related %}
+        <h3 class="mini-heading">Related publications</h3>
+        <ul class="related-list">
+          {%- for pub in site.data.publications %}
+          {%- if pub.doi and theme.related contains pub.doi %}
+          <li>
+            <a href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>
+            <span><em>{{ pub.venue }}</em> · {{ pub.year }}</span>
+          </li>
+          {%- endif %}
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{%- endfor %}

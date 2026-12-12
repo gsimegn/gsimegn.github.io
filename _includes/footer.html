@@ -1,0 +1,45 @@
+{%- assign lab = site.data.lab -%}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/img/logo-mark.svg' | relative_url }}" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">{{ lab.short_name }}</span>
+          <span class="brand-sub">MRS Lab</span>
+        </span>
+      </a>
+      <p class="footer-tagline">{{ lab.tagline }}</p>
+    </div>
+    <div>
+      <h2 class="footer-heading">Affiliation</h2>
+      <address>
+        {%- for line in lab.affiliation %}
+        <span>{{ line }}</span>
+        {%- endfor %}
+        <span>{{ lab.city }}</span>
+      </address>
+    </div>
+    <div>
+      <h2 class="footer-heading">Explore</h2>
+      <ul class="footer-links">
+        {%- for item in site.data.navigation %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-heading">Connect</h2>
+      <ul class="footer-links footer-social">
+        <li><a href="mailto:{{ lab.email }}">{% include icon.html name="mail" %}{{ lab.email }}</a></li>
+        <li><a href="{{ lab.links.github }}">{% include icon.html name="github" %}GitHub</a></li>
+        <li><a href="{{ lab.links.scholar }}">{% include icon.html name="scholar" %}Google Scholar</a></li>
+        <li><a href="{{ lab.links.orcid }}">{% include icon.html name="orcid" %}ORCID</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {{ site.time | date: "%Y" }} {{ lab.name }}</span>
+    <span>Built with Jekyll · Hosted on GitHub Pages</span>
+  </div>
+</footer>

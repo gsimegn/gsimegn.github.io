@@ -1,0 +1,33 @@
+# ------------------------------------------------------------------
+# Site settings. Most lab details live in _data/lab.yml.
+# ------------------------------------------------------------------
+title: OptimAddis MRS Lab
+description: >-
+  A research lab dedicated to advanced optimization of magnetic resonance
+  spectroscopy for enhanced metabolic characterization.
+url: "https://gsimegn.github.io"
+baseurl: ""            # keep empty for a username.github.io site
+lang: en
+logo: /assets/img/OptimAddis-mark-512.png
+image: /assets/img/OptimAddis-logo-dark.png   # default preview image when the site is shared
+
+permalink: /news/:year/:title/
+timezone: America/New_York
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .gitignore
+  - vendor
+  - node_modules
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }

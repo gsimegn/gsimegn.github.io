@@ -1,0 +1,149 @@
+# Research themes.
+#   summary  -> short text on the home page cards
+#   details  -> longer text on the Research page (Markdown allowed)
+#   figures  -> list of {file, caption, light}; files in assets/img/research/
+#               light: true puts the figure on a white card (for figures with white backgrounds)
+#   related  -> DOIs from _data/publications.yml listed under the theme
+- id: edited-mrs
+  title: Edited MRS
+  icon: editing
+  summary: >-
+    Spectral editing to resolve low-concentration metabolites such as GABA,
+    glutathione, lactate, β-hydroxybutyrate and methylmalonic acid.
+  details: >-
+    Many metabolites that matter clinically sit underneath much larger signals in a
+    conventional spectrum. J-difference editing uses frequency-selective pulses to
+    modulate a coupled spin system in alternate transients, so that subtraction removes
+    the overlapping signals and leaves the target. We develop and optimize MEGA-PRESS,
+    HERMES, HERCULES and ISTHMUS acquisitions, design editing schemes for new targets such
+    as β-hydroxybutyrate and methylmalonic acid, and model every scheme with
+    density-matrix simulation before it reaches the scanner.
+  keywords: [MEGA-PRESS, HERMES, HERCULES, ISTHMUS]
+  methods: [J-difference editing, Hadamard encoding, Density-matrix simulation, Out-of-voxel artifact control]
+  figures:
+    - file: edited-mrs.svg
+      caption: >-
+        J-difference editing of GABA. An editing pulse at 1.90 ppm is applied in alternate
+        transients; subtracting EDIT-OFF from EDIT-ON removes creatine and reveals GABA+ at
+        3.0 ppm. Illustration from simulated spectra.
+  related: [10.1002/nbm.70182, 10.1002/mrm.70211, 10.1002/mrm.70138]
+
+- id: sequence-design
+  title: Sequence & RF pulse design
+  icon: pulse
+  summary: >-
+    Siemens IDEA pulse-sequence development, GRAPE-optimized RF pulses and
+    gradient schemes that suppress out-of-voxel artifacts.
+  details: >-
+    We write and maintain MRS pulse sequences in Siemens IDEA (C++) and the matching ICE
+    reconstruction. Editing and refocusing pulses are designed with optimal-control (GRAPE)
+    methods for sharper selectivity at clinical power limits. Crusher gradients are
+    optimized across all coherence-transfer pathways with weighted pathway suppression,
+    which removes out-of-voxel echoes while preserving signal from the voxel of interest.
+  keywords: [IDEA, GRAPE, Gradient optimization]
+  methods: [Siemens IDEA / ICE, Optimal-control RF pulses, Coherence-transfer-pathway analysis, Crusher gradient optimization]
+  figures:
+    - file: sequence-optimized.svg
+      light: true
+      caption: >-
+        Edited MEGA-PRESS timing diagram with the delay-filling optimized crusher gradient
+        scheme (blue) on all three gradient axes.
+    - file: coherence-pathways.svg
+      light: true
+      caption: >-
+        (A) Map of all 81 coherence transfer pathways through the excitation, refocusing and
+        editing pulses; the acquired signal has coherence order p = −1. (B) Crushing moment
+        of each pathway under the optimized scheme, with the weighting assigned to unwanted
+        pathways (red). The intended pathway (green) is the only one left uncrushed.
+  related: [10.1002/nbm.70182, 10.1093/psyrad/kkae013]
+
+- id: motion-correction
+  title: Motion & frequency correction
+  icon: motion
+  summary: >-
+    Volumetric navigators and interleaved water referencing for real-time
+    correction of head motion, shim and frequency drift.
+  details: >-
+    Edited MRS needs long acquisitions, which makes it vulnerable to head motion and to
+    scanner frequency drift. Both broaden and split peaks, and they corrupt difference
+    spectra. We embed volumetric navigators to track head position and shim changes in
+    real time, and interleave water reference signals whose frequency is fed back to the
+    sequence during the scan. The same principles carry over to CEST MRI, where we
+    introduced double volumetric navigators for simultaneous motion and shim correction.
+  keywords: [vNav, Real-time shim, IWR]
+  methods: [Volumetric navigators, Real-time frequency feedback, Prospective shim update, Retrospective alignment]
+  figures:
+    - file: moco-vnav-mrs.webp
+      light: true
+      caption: >-
+        Prospective motion correction for edited MRS with volumetric navigators (vNav). Each
+        navigator is registered in ICE to the reference, and the measured translations and
+        rotations update the voxel before the next acquisition. After a head movement
+        (measurement 224), the corrected sum, GABA-edited and GSH-edited spectra recover their
+        quality.
+  related: [10.1002/mrm.27597, 10.21037/qims.2019.09.15, 10.1002/nbm.5294, 10.1007/s00723-020-01208-y]
+
+- id: machine-learning
+  title: Machine & deep learning
+  icon: network
+  summary: >-
+    Neural networks for spectral quantification trained on large simulated
+    datasets, and AI models for disease detection from medical data.
+  details: >-
+    Because MRS signals can be simulated accurately from spin physics, we can generate very
+    large training sets with known ground truth. We train neural networks, including 1D
+    convolutional networks, on these simulated spectra to separate and quantify overlapping
+    metabolites such as β-hydroxybutyrate and lactate. We also have a long track record in
+    deep learning for medical imaging and clinical data, including histopathology and
+    dermatology images, brain tumor segmentation, and physiological signals.
+  keywords: [1D-CNN, Simulation-based training, Classification]
+  methods: [Physics-based data simulation, 1D convolutional networks, Segmentation networks, Medical image classification]
+  figures:
+    - file: machine-learning.svg
+      caption: >-
+        Simulation-based training: spectra with known metabolite levels train a 1D
+        convolutional network whose estimates are compared with ground truth. Illustration.
+  related: [10.1007/978-3-031-79103-1_2, 10.1002/ski2.81, 10.1007/978-3-031-64151-0_1]
+
+- id: image-analysis
+  title: Image processing & analysis
+  icon: image
+  summary: >-
+    Processing pipelines for quantitative MRI and MRS, from relaxometry and
+    tissue segmentation to standardized, shareable data formats.
+  details: >-
+    Accurate metabolite concentrations depend on what is inside the voxel. We segment
+    anatomical images into gray matter, white matter and CSF, measure tissue relaxation
+    with quantitative mapping (3D-QALAS and DESPOT), and built age- and region-specific
+    water relaxation atlases that correct concentrations across the lifespan. Pipelines are
+    built on Osprey and BIDS, so data from many sites can be processed the same way. We
+    also develop deep-learning segmentation for clinical MRI, including a VGG-infused U-Net
+    that delineates brain tumor sub-regions with modest computing resources.
+  keywords: [Osprey, BIDS, qMRI, Segmentation]
+  methods: [3D-QALAS and DESPOT relaxometry, Tissue segmentation, Brain tumor segmentation, Relaxation atlases, Osprey / BIDS pipelines]
+  figures:
+    - file: brain-tumor-segmentation.webp
+      light: true
+      caption: >-
+        Brain tumor segmentation with a standard U-Net and our VGG-infused U-Net (VIU-Net),
+        compared with ground truth for the necrotic core, surrounding non-enhancing FLAIR
+        hyperintensity (SNFH) and enhancing tumor. Adapted from Degu et al., MImA EMERGE 2024
+        (Springer, 2025).
+  related: [10.1007/978-3-031-79103-1_2, 10.1002/nbm.5300, 10.21037/qims-24-1870, 10.1002/mrm.30340, 10.1002/mrm.30507]
+
+- id: clinical
+  title: Clinical translation
+  icon: clinic
+  summary: >-
+    Bringing these methods to drug-resistant epilepsy, pediatric brain
+    development and inherited metabolic disorders.
+  details: >-
+    Our methods are built to be used in patients. Current targets include drug-resistant
+    epilepsy, where we are developing noninvasive measurement of brain ketones to guide
+    metabolic therapy; pediatric neuroimaging, including the standardized MRS protocol of
+    the HEALthy Brain and Child Development (HBCD) Study; and inherited metabolic disorders
+    such as methylmalonic acidemia. Normative reference ranges across the lifespan make it
+    possible to judge whether an individual measurement is abnormal.
+  keywords: [Epilepsy, Pediatrics, Metabolic disease]
+  methods: [Brain ketone (BHB) measurement, Pediatric MRS protocols, Normative reference ranges, Multi-site studies]
+  related: [10.1016/j.dcn.2024.101452, 10.1002/nbm.5300]

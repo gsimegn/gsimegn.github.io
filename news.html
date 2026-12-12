@@ -1,0 +1,13 @@
+---
+title: News
+permalink: /news/
+lede: Papers, awards, talks and lab updates.
+---
+<ul class="news-list">
+  {%- for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {%- endfor %}
+</ul>

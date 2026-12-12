@@ -1,0 +1,298 @@
+# Publications, newest first.
+# topics: mrs (MR spectroscopy / MRI methods), ml (machine & deep learning), biomed (other biomedical engineering)
+# type:   article (default), review, chapter
+# selected: true  -> shown on the home page
+# note:   optional short remark (e.g. shared first author)
+
+# ---------------- 2026 ----------------
+- title: Identifying out-of-voxel echoes in edited MRS with phase cycle inversion
+  authors: Shams Z, Gad A, Gudmundson AT, Murali-Manohar S, Davies-Jenkins CW, Simegn GL, Simicic D, Song Y, Yedavalli V, Zöllner HJ, Oeltzschner G, Senapati DK, Schnitzler A, Barker PB, Edden RAE
+  venue: Magnetic Resonance in Medicine
+  details: "95(4):1921–1933"
+  year: 2026
+  doi: 10.1002/mrm.70211
+  topics: [mrs]
+
+- title: A digital phantom for MR spectroscopy data simulation
+  authors: van de Sande DM, Gudmundson AT, Murali-Manohar S, Davies-Jenkins CW, Simicic D, Simegn GL, Özdemir İ, Amirrajab S, Merkofer JP, Zöllner HJ, Oeltzschner G, Edden RAE
+  venue: Magnetic Resonance in Medicine
+  details: "95(3):1345–1359"
+  year: 2026
+  doi: 10.1002/mrm.70138
+  topics: [mrs]
+
+- title: Gradient scheme optimization for PRESS-localized edited MRS using weighted pathway suppression
+  authors: Simegn GL, Shams Z, Murali-Manohar S, Simicic D, Gad A, Song Y, Yedavalli V, Davies-Jenkins CW, Gudmundson AT, Zöllner HJ, Oeltzschner G, Edden RAE
+  venue: NMR in Biomedicine
+  details: "39(1):e70182"
+  year: 2026
+  doi: 10.1002/nbm.70182
+  code: https://github.com/gsimegn/gradient-scheme-optimization-press-edited-mrs
+  topics: [mrs]
+  selected: true
+
+- title: "SparGlu: a sparse-data evaluation framework for gated recurrent unit-based blood glucose prediction across varying monitoring intervals"
+  authors: Aboye GT, Gielen J, Simegn GL, Aerts JM
+  venue: Journal of Intelligent Medicine
+  year: 2026
+  doi: 10.1002/jim4.70055
+  topics: [ml]
+
+- title: Modeling the spatiotemporal dynamics of malaria disease outbreaks in southwestern Ethiopia using deep learning
+  authors: Ejeta G, Wedajo E, Gebeyehu WB, Senay AB, Krishnamoorthy J, Degu MZ, Simegn GL, Tegenaw GS
+  venue: Discover Public Health
+  details: "23(1):739"
+  year: 2026
+  doi: 10.1186/s12982-026-02111-w
+  topics: [ml]
+
+# ---------------- 2025 ----------------
+- title: Age dependency of neurometabolite T1 relaxation times
+  authors: Murali-Manohar S, Zöllner HJ, Hupfeld KE, Song Y, Carter EE, Yedavalli V, Hui SC, Simicic D, Gudmundson AT, Simegn GL, Davies-Jenkins CW, Oeltzschner G, Porges EC, Edden RAE
+  venue: Magnetic Resonance in Medicine
+  details: "94(2):508–520"
+  year: 2025
+  doi: 10.1002/mrm.30507
+  topics: [mrs]
+
+- title: Comparison of test-retest repeatability of DESPOT and 3D-QALAS for T1 and T2 mapping
+  authors: Simegn GL, Gagoski B, Song Y, Dean DC 3rd, Hupfeld KE, Murali-Manohar S, Davies-Jenkins CW, Simicic D, Fujita S, Wisnowski J, Yedavalli V, Gudmundson AT, Zöllner HJ, Oeltzschner G, Edden RAE
+  venue: Quantitative Imaging in Medicine and Surgery
+  details: "15(5):3807–3823"
+  year: 2025
+  doi: 10.21037/qims-24-1870
+  topics: [mrs]
+  selected: true
+
+- title: Metabolite T2 relaxation times decrease across the adult lifespan in a large multi-site cohort
+  authors: Hupfeld KE, Murali-Manohar S, Zöllner HJ, Song Y, Davies-Jenkins CW, Gudmundson AT, Simicic D, Simegn GL, Carter EE, Hui SCN, Yedavalli V, Oeltzschner G, Porges EC, Edden RAE
+  venue: Magnetic Resonance in Medicine
+  details: "93(3):916–929"
+  year: 2025
+  doi: 10.1002/mrm.30340
+  topics: [mrs]
+
+- title: A water relaxation atlas for age- and region-specific metabolite concentration correction at 3 T
+  authors: Simegn GL, Song Y, Murali-Manohar S, Zöllner HJ, Davies-Jenkins CW, Simicic D, Hupfeld KE, Gudmundson AT, Muska E, Carter E, Hui SCN, Yedavalli V, Oeltzschner G, Dean DC 3rd, Ceritoglu C, Ratnanather JT, Porges E, Edden RAE
+  venue: NMR in Biomedicine
+  details: "38(1):e5300"
+  year: 2025
+  doi: 10.1002/nbm.5300
+  topics: [mrs]
+  selected: true
+
+- title: "Motion and magnetic field inhomogeneity correction techniques for chemical exchange saturation transfer (CEST) MRI: a contemporary review"
+  authors: Simegn GL, Sun PZ, Zhou J, Kim M, Reddy R, Zu Z, Zaiss M, Yadav NN, Edden RAE, van Zijl PCM, Knutsson L
+  venue: NMR in Biomedicine
+  details: "38(1):e5294"
+  year: 2025
+  doi: 10.1002/nbm.5294
+  type: review
+  topics: [mrs]
+  selected: true
+
+- title: "Optimized brain tumor segmentation for resource constrained settings: VGG-infused U-Net approach"
+  authors: Degu MZ, Raymond C, Zhang D, Saleh A, Anazodo UC, Simegn GL
+  venue: Medical Information Computing (MImA EMERGE 2024), Springer CCIS vol. 2240
+  year: 2025
+  doi: 10.1007/978-3-031-79103-1_2
+  type: chapter
+  topics: [ml, mrs]
+  selected: true
+
+- title: Cervical cancer histopathological image classification using imbalanced domain learning
+  authors: Simegn GL, Degu MZ, Tegenaw GS
+  venue: Advancement of Science and Technology (ICAST 2023), Springer
+  year: 2025
+  doi: 10.1007/978-3-031-64151-0_1
+  type: chapter
+  topics: [ml]
+
+- title: Maternal health risk analysis, automated pregnancy risk level identification and status monitoring system based on multivariable clinical data
+  authors: Simegn GL, Degu MZ
+  venue: Health Technology
+  details: "9:1"
+  year: 2025
+  doi: 10.21037/ht-23-10
+  topics: [ml]
+
+# ---------------- 2024 ----------------
+- title: "Advancements in MR hardware systems and magnetic field control: B0 shimming, RF coils, and gradient techniques for enhancing magnetic resonance imaging and spectroscopy"
+  authors: Shang Y, Simegn GL, Gillen K, Yang HJ, Han H
+  venue: Psychoradiology
+  details: "4:kkae013"
+  year: 2024
+  doi: 10.1093/psyrad/kkae013
+  type: review
+  note: Shared first author
+  topics: [mrs]
+
+- title: "Quantifying brain development in the HEALthy Brain and Child Development (HBCD) Study: the magnetic resonance imaging and spectroscopy protocol"
+  authors: Dean DC 3rd, Tisdall MD, Wisnowski JL, … Simegn GL, … Fair DA, Smyser CD, Elison JT; HBCD MRI Working Group
+  venue: Developmental Cognitive Neuroscience
+  details: "70:101452"
+  year: 2024
+  doi: 10.1016/j.dcn.2024.101452
+  topics: [mrs]
+
+- title: "Spatiotemporal distribution of climate-sensitive disease incidences in Ethiopia: a longitudinal retrospective analysis of malaria, meningitis, cholera, dysentery, leishmaniasis and dengue fever between 2010 and 2022/2023"
+  authors: Simegn GL, Degu MZ, Gebeyehu WB, Senay AB, Krishnamoorthy J, Tegenaw GS
+  venue: BMC Public Health
+  details: "24(1):697"
+  year: 2024
+  doi: 10.1186/s12889-024-18054-3
+  topics: [biomed]
+
+- title: Digital clinical decision support system for screening of eye diseases
+  authors: Simegn GL, Degu MZ
+  venue: Advancement of Science and Technology in Sustainable Manufacturing and Process Engineering, Springer
+  year: 2024
+  doi: 10.1007/978-3-031-41173-1_3
+  type: chapter
+  topics: [ml]
+
+- title: "Rule-based expert system for the diagnosis of maternal complications during pregnancy: for low resource settings"
+  authors: Gebremariam BM, Aboye GT, Dessalegn AA, Simegn GL
+  venue: Digital Health
+  details: "10:20552076241230073"
+  year: 2024
+  doi: 10.1177/20552076241230073
+  topics: [ml]
+
+# ---------------- 2023 ----------------
+- title: An artificial intelligence-based approach for automated classification of obstructive sleep apnea by considering multi-modal feature fusion technique
+  authors: Pratyasha P, Gupta S, Simegn GL
+  venue: Sleep and Vigilance
+  details: "7:207–218"
+  year: 2023
+  doi: 10.1007/s41782-023-00248-1
+  topics: [ml]
+
+- title: Artificial intelligence-based breast and cervical cancer diagnosis and management system
+  authors: Zewde ET, Degu MZ, Simegn GL
+  venue: International Conference on Advances of Science and Technology (ICAST 2022), Springer
+  details: "79–94"
+  year: 2023
+  type: chapter
+  topics: [ml]
+
+# ---------------- 2022 ----------------
+- title: Computer-aided decision support system for diagnosis of heart diseases
+  authors: Simegn GL, Gebeyehu WB, Degu MZ
+  venue: Research Reports in Clinical Cardiology
+  details: "13:39–54"
+  year: 2022
+  topics: [ml]
+
+- title: Cervix type and cervical cancer classification system using deep learning techniques
+  authors: Habtemariam LW, Zewde ET, Simegn GL
+  venue: "Medical Devices: Evidence and Research"
+  details: "15:163–176"
+  year: 2022
+  topics: [ml]
+
+- title: Acquisition and classification of lung sounds for improving the efficacy of auscultation diagnosis of pulmonary diseases
+  authors: Abera Tessema B, Nemomssa HD, Simegn GL
+  venue: "Medical Devices: Evidence and Research"
+  details: "15:89–102"
+  year: 2022
+  topics: [ml]
+
+- title: Automatic skin disease diagnosis using deep learning from clinical image and patient information
+  authors: Muhaba KA, Dese K, Aga TM, Zewdu FT, Simegn GL
+  venue: Skin Health and Disease
+  details: "2(1):e81"
+  year: 2022
+  doi: 10.1002/ski2.81
+  topics: [ml]
+  selected: true
+
+- title: Classification of Parkinson's disease using EMG signals from different upper limb movements based on multiclass support vector machine
+  authors: Adem HM, Tessema AW, Simegn GL
+  venue: International Journal Bioautomation
+  details: "26(1):109"
+  year: 2022
+  topics: [ml]
+
+- title: Machine learning-based automatic sleep apnoea and severity level classification using ECG and SpO2 signals
+  authors: Simegn GL, Nemomssa HD, Ayalew MP
+  venue: Journal of Medical Engineering & Technology
+  details: "46(2):148–157"
+  year: 2022
+  topics: [ml]
+
+- title: AI-based heart disease and brain stroke prediction using multi-modal patient data
+  authors: Simegn GL, Degu MZ
+  venue: Pan African Conference on Artificial Intelligence (PanAfriCon AI 2022), Springer
+  details: "67–78"
+  year: 2022
+  type: chapter
+  topics: [ml]
+
+- title: Automatic diagnosis of breast cancer from histopathological images using deep learning technique
+  authors: Zewde ET, Simegn GL
+  venue: Advances of Science and Technology (ICAST 2021), Springer
+  details: "619–634"
+  year: 2022
+  type: chapter
+  topics: [ml]
+
+# ---------------- 2021 ----------------
+- title: Classification of breast cancer types, sub-types and grade from histopathological images using deep learning technique
+  authors: Zewdie ET, Tessema AW, Simegn GL
+  venue: Health and Technology
+  details: "11:1277–1290"
+  year: 2021
+  topics: [ml]
+  selected: true
+
+- title: Sleep apnea syndrome detection and classification of severity level from ECG and SpO2 signals
+  authors: Ayalew MP, Nemomssa HD, Simegn GL
+  venue: Health Technology
+  details: "5:13"
+  year: 2021
+  doi: 10.21037/ht-21-18
+  topics: [ml]
+
+- title: Quantitative analysis of blood cells from microscopic images using convolutional neural network
+  authors: Tessema AW, Mohammed MA, Simegn GL, Kwa TC
+  venue: Medical & Biological Engineering & Computing
+  details: "59(1):143–152"
+  year: 2021
+  topics: [ml]
+
+# ---------------- 2020 ----------------
+- title: Chemical exchange saturation transfer MRI optimal continuous wave RF irradiation parameters for glycogen (glycoCEST) detection
+  authors: Simegn GL, Alhamud A, Robertson FC, van der Kouwe AJ
+  venue: Applied Magnetic Resonance
+  details: "51:621–640"
+  year: 2020
+  doi: 10.1007/s00723-020-01208-y
+  topics: [mrs]
+
+# ---------------- 2019 ----------------
+- title: Repeatability and reproducibility of prospective motion- and shim-corrected 2D glycoCEST MRI
+  authors: Simegn GL, Alhamud A, van der Kouwe AJ, Meintjes EM, Robertson FC
+  venue: Quantitative Imaging in Medicine and Surgery
+  details: "9(10):1674–1685"
+  year: 2019
+  doi: 10.21037/qims.2019.09.15
+  topics: [mrs]
+
+- title: Real-time simultaneous shim and motion measurement and correction in glycoCEST MRI using double volumetric navigators (DvNavs)
+  authors: Simegn GL, van der Kouwe AJ, Robertson FC, Meintjes EM, Alhamud A
+  venue: Magnetic Resonance in Medicine
+  details: "81(4):2600–2613"
+  year: 2019
+  doi: 10.1002/mrm.27597
+  topics: [mrs]
+  selected: true
+
+# ---------------- 2015 ----------------
+- title: Extraction of fetal ECG from abdominal ECG and heart rate variability analysis
+  authors: Simegn GL, Kassaw Y, Assefa D
+  venue: Afro-European Conference for Industrial Advancement (AECIA 2014), Springer
+  details: "65–76"
+  year: 2015
+  type: chapter
+  topics: [biomed]

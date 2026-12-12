@@ -1,0 +1,147 @@
+# MRS/MRI talks and presentations, newest first.
+# kind: invited, oral, power-pitch, poster, digital-poster, flash, workshop, seminar
+# presenter: who gave it (shown when it is not the PI)
+
+# ---------------- Invited lectures ----------------
+- date: 2025-12
+  title: "Advanced edited magnetic resonance spectroscopy: acquisition, data analysis, and applications"
+  event: Invited lecture, KU Leuven
+  location: Leuven, Belgium
+  kind: invited
+
+- date: 2024-03
+  title: "Advanced edited magnetic resonance spectroscopy: acquisition, data analysis, and applications"
+  event: Invited lecture, AdventHealth / University of Central Florida
+  location: Florida, USA
+  kind: invited
+
+# ---------------- ISMRM 2026, Cape Town ----------------
+- date: 2026-05
+  title: Diffusion-regularized gradient scheme optimization for PRESS-localized edited MRS using weighted pathway suppression
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: oral
+
+- date: 2026-05
+  title: Methylmalonic acid, a new target for Hadamard-edited MRS
+  presenter: Yulu Song
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: oral
+  award: Magna Cum Laude
+
+- date: 2026-05
+  title: "BasisREMY: from MRS data to study-specific basis sets via automated metadata extraction and guided simulation"
+  presenter: Julian Merkofer
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: power-pitch
+
+- date: 2026-05
+  title: New age-dependent relaxation times for pediatric MRS at 3 T
+  presenter: Saipavitra Murali-Manohar
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: power-pitch
+
+- date: 2026-05
+  title: "Age-related changes in neurometabolite levels during early infancy: using HBCD MRS Data Release 1.0"
+  presenter: Saipavitra Murali-Manohar
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: power-pitch
+
+- date: 2026-05
+  title: "Age- and region-specific water relaxation atlases for metabolite concentration correction: comparison of QALAS and DESPOT"
+  presenter: Abdelrahman Gad
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: digital-poster
+
+- date: 2026-05
+  title: Identifying out-of-voxel echoes in edited MRS with phase cycle inversion
+  presenter: Zahra Shams
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: poster
+
+- date: 2026-05
+  title: Age-related changes in relaxation do not drive metabolite aging findings
+  presenter: Yulu Song
+  event: ISMRM Annual Meeting
+  location: Cape Town, South Africa
+  kind: flash
+
+# ---------------- ISMRM 2025, Honolulu ----------------
+- date: 2025-05
+  title: Water relaxation atlas for age- and region-specific metabolite correction in the Osprey MRS analysis workflow
+  event: ISMRM Annual Meeting
+  location: Honolulu, HI
+  kind: digital-poster
+  award: Top-5 abstract, ISMRM MRS Study Group
+
+- date: 2025-05
+  title: "Comparing the test-retest reproducibility of quantitative T1 and T2 mapping: DESPOT and 3D-QALAS"
+  event: ISMRM Annual Meeting
+  location: Honolulu, HI
+  kind: digital-poster
+
+- date: 2025-05
+  title: "Age-related changes in brain metabolites in early infancy: a cross-sectional analysis of the first HBCD data release"
+  presenter: Saipavitra Murali-Manohar
+  event: ISMRM Annual Meeting
+  location: Honolulu, HI
+  kind: oral
+
+- date: 2025-05
+  title: Metabolite T1 and T2 relaxation times in healthy aging
+  presenter: Saipavitra Murali-Manohar
+  event: ISMRM Annual Meeting
+  location: Honolulu, HI
+  kind: oral
+
+- date: 2025-05
+  title: A digital phantom for 3D MR spectroscopy data simulation
+  presenter: Dennis van de Sande
+  event: ISMRM Annual Meeting
+  location: Honolulu, HI
+  kind: digital-poster
+
+- date: 2025-05
+  title: Transverse relaxation of metabolites from birth across the lifespan
+  presenter: Yulu Song
+  event: ISMRM Annual Meeting
+  location: Honolulu, HI
+  kind: digital-poster
+
+# ---------------- Earlier ----------------
+- date: 2024-10
+  title: A water relaxation atlas for age- and region-specific metabolite concentration correction
+  event: ISMRM Workshop on MR Spectroscopy
+  location: Boston, MA
+  kind: workshop
+
+- date: 2018-11
+  title: Reproducibility study of CEST MRI using motion and shim navigated CEST sequence
+  event: 7th International Workshop on CEST MRI
+  location: Beijing, China
+  kind: workshop
+
+- date: 2018-06
+  title: Real-time simultaneous shim and motion measurement and correction in CEST MRI using double volumetric navigators (DvNavs)
+  event: Joint Annual Meeting ISMRM-ESMRMB
+  location: Paris, France
+  kind: power-pitch
+  award: Magna Cum Laude Merit Award
+
+- date: 2017-09
+  title: 3D volumetric navigators for real-time motion correction in CEST MRI
+  event: ISMRM Workshop on Motion Correction in MRI and MRS
+  location: Cape Town, South Africa
+  kind: workshop
+
+- date: 2017-09
+  title: Relative quantification of glycogen using a novel MRI technique (CEST)
+  event: University of Cape Town Postgraduate Research Seminar
+  location: Cape Town, South Africa
+  kind: seminar

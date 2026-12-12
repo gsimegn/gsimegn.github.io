@@ -1,0 +1,145 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+eyebrow: Publications
+lede: >-
+  Peer-reviewed papers, reviews and book chapters, and our talks and presentations at
+  MRS and MRI meetings.
+---
+{%- assign lab = site.data.lab -%}
+{%- capture pi_bold -%}<strong>{{ lab.pi_cite }}</strong>{%- endcapture -%}
+{%- assign n_total = site.data.publications.size -%}
+{%- assign n_first = 0 -%}{%- assign n_mrs = 0 -%}{%- assign n_ml = 0 -%}
+{%- for pub in site.data.publications -%}
+  {%- assign a0 = pub.authors | split: ',' | first | strip -%}
+  {%- if a0 == lab.pi_cite %}{% assign n_first = n_first | plus: 1 %}{% endif -%}
+  {%- if pub.topics contains 'mrs' %}{% assign n_mrs = n_mrs | plus: 1 %}{% endif -%}
+  {%- if pub.topics contains 'ml' %}{% assign n_ml = n_ml | plus: 1 %}{% endif -%}
+{%- endfor -%}
+
+{% include page-hero.html %}
+
+<section class="pub-stats" aria-label="Publication summary">
+  <div class="container pub-stats-grid">
+    <div><span class="impact-value">{{ n_total }}</span><span class="impact-label">Publications</span></div>
+    <div><span class="impact-value">{{ n_first }}</span><span class="impact-label">First-author</span></div>
+    <div><span class="impact-value">{{ n_mrs }}</span><span class="impact-label">MRS &amp; MRI</span></div>
+    <div><span class="impact-value">{{ n_ml }}</span><span class="impact-label">Machine learning</span></div>
+    <div><span class="impact-value">{{ site.data.presentations.size }}</span><span class="impact-label">MRS/MRI talks</span></div>
+  </div>
+</section>
+
+<!-- Publications ---------------------------------------------------- -->
+<section class="section section-white pubs-page" id="papers">
+  <div class="container">
+    <div class="pub-toolbar" data-pub-toolbar>
+      <label class="pub-search">
+        <span class="sr-only">Search publications</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" placeholder="Search title, author or journal" data-pub-search>
+      </label>
+      <div class="filter" role="group" aria-label="Topic" data-pub-topic>
+        <button type="button" class="is-active" data-value="all">All</button>
+        <button type="button" data-value="mrs">MRS &amp; MRI</button>
+        <button type="button" data-value="ml">Machine learning</button>
+        <button type="button" data-value="biomed">Biomedical</button>
+      </div>
+      <div class="pub-toolbar-row">
+        <label class="select">
+          <span class="sr-only">Publication type</span>
+          <select data-pub-type>
+            <option value="all">All types</option>
+            <option value="article">Journal articles</option>
+            <option value="review">Reviews</option>
+            <option value="chapter">Book chapters</option>
+          </select>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" data-pub-first>
+          <span>First-author only</span>
+        </label>
+        <span class="pub-count" data-pub-count aria-live="polite">{{ n_total }} of {{ n_total }}</span>
+      </div>
+    </div>
+
+    <div class="pub-years">
+      {%- assign last_year = '' -%}
+      {%- for pub in site.data.publications -%}
+        {%- assign y = pub.year | append: '' -%}
+        {%- if y != last_year -%}
+          {%- unless forloop.first %}</ol></div>{% endunless %}
+          <div class="pub-year-group" data-year-group>
+            <h2 class="pub-year-heading">{{ y }}</h2>
+            <ol class="pub-list pub-list-full">
+          {%- assign last_year = y -%}
+        {%- endif -%}
+        {%- assign a0 = pub.authors | split: ',' | first | strip -%}
+        {%- assign ptype = pub.type | default: 'article' -%}
+        <li class="pub" data-topics="{{ pub.topics | join: ' ' }}" data-type="{{ ptype }}" data-first="{% if a0 == lab.pi_cite %}1{% else %}0{% endif %}">
+          <div class="pub-body">
+            <h3 class="pub-title">{{ pub.title }}</h3>
+            <p class="pub-authors">{{ pub.authors | replace: lab.pi_cite, pi_bold }}</p>
+            <p class="pub-venue"><em>{{ pub.venue }}</em>{% if pub.details %} · {{ pub.details }}{% endif %}{% if pub.note %} · <span class="pub-note">{{ pub.note }}</span>{% endif %}</p>
+          </div>
+          <div class="pub-links">
+            {%- if ptype == 'review' %}<span class="tag tag-type">Review</span>{% elsif ptype == 'chapter' %}<span class="tag tag-type">Chapter</span>{% endif %}
+            {%- for t in pub.topics %}{% include pub-tag.html topic=t %}{% endfor %}
+            {%- if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI {% include icon.html name="external" %}</a>{% elsif pub.url %}<a href="{{ pub.url }}">Link {% include icon.html name="external" %}</a>{% endif %}
+            {%- if pub.code %}<a href="{{ pub.code }}">Code {% include icon.html name="code" %}</a>{% endif %}
+          </div>
+        </li>
+        {%- if forloop.last %}</ol></div>{% endif -%}
+      {%- endfor %}
+    </div>
+    <p class="pub-empty" data-pub-empty hidden>No publications match these filters.</p>
+    <p class="pub-more">For citation counts and the complete record, see <a href="{{ lab.links.scholar }}">Google Scholar</a> and <a href="{{ lab.links.orcid }}">ORCID</a>.</p>
+  </div>
+</section>
+
+<!-- Presentations --------------------------------------------------- -->
+{%- assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+<section class="section section-light" id="presentations">
+  <div class="container">
+    <div class="section-head section-head-row">
+      <div>
+        <p class="eyebrow">Talks &amp; presentations</p>
+        <h2>MRS and MRI presentations</h2>
+      </div>
+      <div class="filter" role="group" aria-label="Presentation type" data-talk-filter>
+        <button type="button" class="is-active" data-value="all">All</button>
+        <button type="button" data-value="talk">Invited &amp; oral</button>
+        <button type="button" data-value="poster">Posters &amp; pitches</button>
+        <button type="button" data-value="workshop">Workshops</button>
+      </div>
+    </div>
+    <ol class="talk-list">
+      {%- assign talks_sorted = site.data.presentations | sort: 'date' | reverse -%}
+      {%- for t in talks_sorted %}
+      {%- assign parts = t.date | split: '-' -%}
+      {%- assign mi = parts[1] | plus: 0 | minus: 1 -%}
+      {%- case t.kind -%}
+        {%- when 'invited' -%}{%- assign group = 'talk' -%}{%- assign kind = 'Invited lecture' -%}
+        {%- when 'oral' -%}{%- assign group = 'talk' -%}{%- assign kind = 'Oral' -%}
+        {%- when 'power-pitch' -%}{%- assign group = 'poster' -%}{%- assign kind = 'Power pitch' -%}
+        {%- when 'digital-poster' -%}{%- assign group = 'poster' -%}{%- assign kind = 'Digital poster' -%}
+        {%- when 'poster' -%}{%- assign group = 'poster' -%}{%- assign kind = 'Poster' -%}
+        {%- when 'flash' -%}{%- assign group = 'poster' -%}{%- assign kind = 'Flash talk' -%}
+        {%- when 'seminar' -%}{%- assign group = 'workshop' -%}{%- assign kind = 'Seminar' -%}
+        {%- else -%}{%- assign group = 'workshop' -%}{%- assign kind = 'Workshop' -%}
+      {%- endcase %}
+      <li class="talk" data-group="{{ group }}">
+        <time class="talk-date">{{ months[mi] }} {{ parts[0] }}</time>
+        <div class="talk-body">
+          <div class="talk-meta">
+            <span class="talk-kind talk-kind-{{ group }}">{{ kind }}</span>
+            {%- if t.award %}<span class="talk-award">{{ t.award }}</span>{% endif %}
+          </div>
+          <h3>{{ t.title }}</h3>
+          <p>{{ t.event }} · {{ t.location }}{% if t.presenter %} · <span class="talk-presenter">Presented by {{ t.presenter }}</span>{% endif %}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

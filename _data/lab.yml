@@ -1,0 +1,34 @@
+# Core lab details used across the site.
+name: OptimAddis MRS Lab
+short_name: OptimAddis
+tagline: Optimizing the Future of MRS
+mission: >-
+  A research lab dedicated to advanced optimization of magnetic resonance
+  spectroscopy for enhanced metabolic characterization.
+
+pi: Gizeaddis L. Simegn, PhD
+# How the PI's name appears in author lists; it is shown in bold.
+pi_cite: Simegn GL
+
+affiliation:
+  - Division of MR Research
+  - Russell H. Morgan Department of Radiology and Radiological Science
+  - Johns Hopkins University School of Medicine
+  - F.M. Kirby Research Center for Functional Brain Imaging
+city: Baltimore, MD
+
+email: gsimegn1@jh.edu
+links:
+  github: https://github.com/gsimegn
+  scholar: https://scholar.google.com/citations?user=22sczwwAAAAJ&hl=en
+  orcid: https://orcid.org/0000-0003-1333-4555
+
+hiring:
+  show: false
+  title: We're recruiting a postdoctoral fellow in edited MRS
+  text: >-
+    Join us to develop and validate physics- and AI-driven edited MRS methods
+    for noninvasive measurement of brain metabolites at 3T: density-matrix
+    simulation, Siemens sequence implementation, and deep-learning
+    quantification.
+  email_subject: Postdoc-Edited-MRS-[your last name]

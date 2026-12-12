@@ -1,0 +1,22 @@
+<header class="site-header{% if page.hero %} is-over-hero{% endif %}" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.data.lab.name }} home">
+      <img src="{{ '/assets/img/logo-mark.svg' | relative_url }}" alt="" width="38" height="38">
+      <span class="brand-text">
+        <span class="brand-name">{{ site.data.lab.short_name }}</span>
+        <span class="brand-sub">MRS Lab</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      {% include icon.html name="menu" %}<span class="sr-only">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" data-nav>
+      {%- for item in site.data.navigation %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- endfor %}
+      {%- if site.data.lab.hiring.show %}
+      <a class="nav-cta" href="{{ '/#join' | relative_url }}">Join us</a>
+      {%- endif %}
+    </nav>
+  </div>
+</header>

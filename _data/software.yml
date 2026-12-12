@@ -1,0 +1,30 @@
+# Software and sequences. "featured: true" shows a wide card.
+- name: Edited MRS sequences for Siemens
+  featured: true
+  language: C++ / IDEA
+  description: >-
+    MEGA-PRESS, HERMES, HERCULES and ISTHMUS implementations for Siemens
+    scanners, disseminated to more than 100 research sites worldwide.
+  tags: [MEGA-PRESS, HERMES, HERCULES, ISTHMUS]
+  link_label: Request the sequences
+  link: "mailto:gsimegn1@jh.edu?subject=Edited%20MRS%20sequence%20request"
+
+- name: Gradient scheme optimization
+  language: MATLAB
+  description: >-
+    Weighted DOTCOPS gradient optimization for PRESS-localized edited MRS,
+    reducing out-of-voxel artifacts.
+  link_label: GitHub
+  link: https://github.com/gsimegn/gradient-scheme-optimization-press-edited-mrs
+
+# Placeholders: shown on the Software page as "Coming soon", hidden on the home page.
+# Replace name/description/link and delete "placeholder: true" when a tool is ready.
+- name: Tool name
+  placeholder: true
+  language: Language
+  description: Short description to be added.
+
+- name: Tool name
+  placeholder: true
+  language: Language
+  description: Short description to be added.
