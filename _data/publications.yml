@@ -1,6 +1,6 @@
 # Publications, newest first.
 # topics: mrs (MR spectroscopy / MRI methods), ml (machine & deep learning), biomed (other biomedical engineering)
-# type:   article (default), review, chapter
+# type:   article (default), review, commentary, chapter
 # selected: true  -> shown on the home page
 # note:   optional short remark (e.g. shared first author)
 
@@ -45,6 +45,22 @@
   year: 2026
   doi: 10.1186/s12982-026-02111-w
   topics: [ml]
+
+- title: "User-centered diabetes self-management app (DiabAid Nexus) in sub-Saharan Africa: development and usability study"
+  authors: Aboye GT, Gebremichael EH, Simegn GL, Aerts JM
+  venue: Journal of Medical Internet Research
+  details: "28:e87110"
+  year: 2026
+  doi: 10.2196/87110
+  topics: [biomed]
+
+- title: "Challenges and needs of people living with diabetes in self-management in Ethiopia: a qualitative exploration"
+  authors: Aboye GT, Simegn GL, Aerts JM
+  venue: BMC Public Health
+  details: "Epub ahead of print"
+  year: 2026
+  doi: 10.1186/s12889-026-28399-6
+  topics: [biomed]
 
 # ---------------- 2025 ----------------
 - title: Age dependency of neurometabolite T1 relaxation times
@@ -159,7 +175,39 @@
   doi: 10.1177/20552076241230073
   topics: [ml]
 
+- title: "Assessment of the barriers and enablers of the use of mHealth systems in sub-Saharan Africa according to the perceptions of patients, physicians, and health care executives in Ethiopia: qualitative study"
+  authors: Aboye GT, Simegn GL, Aerts JM
+  venue: Journal of Medical Internet Research
+  details: "26:e50337"
+  year: 2024
+  doi: 10.2196/50337
+  topics: [biomed]
+
+- title: "Diagnostic error during antenatal care visit in selected health facilities of Ethiopia: a survey"
+  authors: Gebremariam BM, Aboye GT, Dessalegn AA, Simegn GL
+  venue: Discover Health Systems
+  details: "3(1):14"
+  year: 2024
+  doi: 10.1007/s44250-024-00077-7
+  topics: [biomed]
+
 # ---------------- 2023 ----------------
+- title: "Unveiling the vision: exploring the potential of image analysis in Africa"
+  authors: Rahmoon MA, Simegn GL, William W, Reiche MA
+  venue: Nature Methods
+  details: "20(7):979–981"
+  year: 2023
+  type: commentary
+  topics: [biomed]
+
+- title: "Current evidence on the use of mHealth approaches in sub-Saharan Africa: a scoping review"
+  authors: Aboye GT, Vande Walle M, Simegn GL, Aerts JM
+  venue: Health Policy and Technology
+  details: "12(4):100806"
+  year: 2023
+  type: review
+  topics: [biomed]
+
 - title: An artificial intelligence-based approach for automated classification of obstructive sleep apnea by considering multi-modal feature fusion technique
   authors: Pratyasha P, Gupta S, Simegn GL
   venue: Sleep and Vigilance
@@ -175,6 +223,36 @@
   year: 2023
   type: chapter
   topics: [ml]
+
+- title: Smartphone-based detection and classification of poultry diseases from chicken fecal images using deep learning techniques
+  authors: Degu MZ, Simegn GL
+  venue: Smart Agricultural Technology
+  details: "4:100221"
+  year: 2023
+  topics: [ml]
+
+- title: Development of birth weight estimation model for Ethiopian population from sonographic evaluation
+  authors: Seman NM, Adem HM, Disasa FA, Simegn GL
+  venue: BMC Pregnancy and Childbirth
+  details: "23(1):850"
+  year: 2023
+  doi: 10.1186/s12884-023-06145-9
+  topics: [biomed]
+
+- title: "mHealth in sub-Saharan Africa and Europe: context of current health, healthcare status, and demographic structure"
+  authors: Aboye GT, Vande Walle M, Simegn GL, Aerts JM
+  venue: Digital Health
+  details: "9:20552076231178420"
+  year: 2023
+  topics: [biomed]
+
+- title: "mHealth in sub-Saharan Africa and Europe: a systematic review comparing the use and availability of mHealth approaches in sub-Saharan Africa and Europe"
+  authors: Aboye GT, Vande Walle M, Simegn GL, Aerts JM
+  venue: Digital Health
+  details: "9:20552076231180972"
+  year: 2023
+  type: review
+  topics: [biomed]
 
 # ---------------- 2022 ----------------
 - title: Computer-aided decision support system for diagnosis of heart diseases
@@ -237,6 +315,27 @@
   type: chapter
   topics: [ml]
 
+- title: Low cost, non-invasive, and continuous vital signs monitoring device for pregnant women in low resource settings (Lvital device)
+  authors: Dese K, Ayana G, Simegn GL
+  venue: HardwareX
+  details: "11:e00276"
+  year: 2022
+  topics: [biomed]
+
+- title: Planning and budgeting of medical devices among Ethiopian public hospitals
+  authors: Gamessa TW, Abebe ST, Abate LD, Abo MK, Mekonnen AA, Tadesse ZK, Woyesa AF, Obse RB, Ibrahim MA, Simegn GL
+  venue: ClinicoEconomics and Outcomes Research
+  details: "14:405–413"
+  year: 2022
+  topics: [biomed]
+
+- title: The impact of khat chewing on heart activity and rehabilitation therapy from khat addiction in healthy khat chewers
+  authors: Kassaw EA, Aboye GT, Yilma D, Dhaba S, Simegn GL
+  venue: Scientific Reports
+  details: "12(1):22083"
+  year: 2022
+  topics: [biomed]
+
 # ---------------- 2021 ----------------
 - title: Classification of breast cancer types, sub-types and grade from histopathological images using deep learning technique
   authors: Zewdie ET, Tessema AW, Simegn GL
@@ -260,6 +359,13 @@
   details: "59(1):143–152"
   year: 2021
   topics: [ml]
+
+- title: Treatment device for neonatal birth asphyxia related hypoxic ischemic encephalopathy
+  authors: Zewdie R, Getachew L, Dubele G, Oluma A, Israel G, Dese K, Simegn GL
+  venue: BMC Pediatrics
+  details: "21(1):487"
+  year: 2021
+  topics: [biomed]
 
 # ---------------- 2020 ----------------
 - title: Chemical exchange saturation transfer MRI optimal continuous wave RF irradiation parameters for glycogen (glycoCEST) detection
@@ -287,6 +393,13 @@
   doi: 10.1002/mrm.27597
   topics: [mrs]
   selected: true
+
+- title: Digital postpartum hemorrhage management device (DPHMD)
+  authors: Tekela DD, Asmare AG, Gebremariam BM, Assegahegn CA, Wami KD, Nemomssa HD, Simegn GL
+  venue: BMC Pregnancy and Childbirth
+  details: "19(1):438"
+  year: 2019
+  topics: [biomed]
 
 # ---------------- 2015 ----------------
 - title: Extraction of fetal ECG from abdominal ECG and heart rate variability analysis
