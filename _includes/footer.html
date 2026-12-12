@@ -12,13 +12,19 @@
       <p class="footer-tagline">{{ lab.tagline }}</p>
     </div>
     <div>
-      <h2 class="footer-heading">Affiliation</h2>
+      <h2 class="footer-heading">Address</h2>
       <address>
-        {%- for line in lab.affiliation %}
+        {%- for line in lab.address %}
+        {%- if forloop.rindex <= 2 %}
+        <a class="footer-map" href="{{ lab.map_link }}">{{ line }}</a>
+        {%- else %}
         <span>{{ line }}</span>
+        {%- endif %}
         {%- endfor %}
-        <span>{{ lab.city }}</span>
       </address>
+      {%- if lab.also_affiliated %}
+      <p class="footer-also">Also affiliated with the {{ lab.also_affiliated }}</p>
+      {%- endif %}
     </div>
     <div>
       <h2 class="footer-heading">Explore</h2>
