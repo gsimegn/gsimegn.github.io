@@ -30,8 +30,10 @@ body_class: home
 <section class="impact" aria-label="Lab at a glance">
   <div class="container impact-grid">
     {%- for item in site.data.impact %}
+    {%- assign v = item.value -%}
+    {%- if v == 'auto-publications' %}{% assign v = site.data.publications.size %}{% endif %}
     <div class="impact-item">
-      <span class="impact-value{% if item.value == '—' %} is-placeholder{% endif %}">{{ item.value }}</span>
+      <span class="impact-value{% if v == '—' %} is-placeholder{% endif %}">{{ v }}</span>
       <span class="impact-label">{{ item.label }}</span>
     </div>
     {%- endfor %}
