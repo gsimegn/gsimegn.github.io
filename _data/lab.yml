@@ -10,12 +10,14 @@ pi: Gizeaddis L. Simegn, PhD
 # How the PI's name appears in author lists; it is shown in bold.
 pi_cite: Simegn GL
 
-affiliation:
+# Mailing address shown in the footer on every page
+address:
   - Division of MR Research
-  - Russell H. Morgan Department of Radiology and Radiological Science
+  - Department of Radiology and Radiological Science
   - Johns Hopkins University School of Medicine
-  - F.M. Kirby Research Center for Functional Brain Imaging
-city: Baltimore, MD
+  - Park Building 367G, 600 N. Wolfe Street
+  - Baltimore, MD 21287
+map_link: https://www.google.com/maps/search/?api=1&query=600+N+Wolfe+St+Baltimore+MD+21287
 
 email: gsimegn1@jh.edu
 links:
