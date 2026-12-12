@@ -9,14 +9,13 @@
   icon: editing
   summary: >-
     Spectral editing to resolve low-concentration metabolites such as GABA,
-    glutathione, lactate, β-hydroxybutyrate and methylmalonic acid.
+    glutathione, lactate, and β-hydroxybutyrate.
   details: >-
     Many metabolites that matter clinically sit underneath much larger signals in a
     conventional spectrum. J-difference editing uses frequency-selective pulses to
     modulate a coupled spin system in alternate transients, so that subtraction removes
-    the overlapping signals and leaves the target. We develop and optimize MEGA-PRESS,
-    HERMES, HERCULES and ISTHMUS acquisitions, design editing schemes for new targets such
-    as β-hydroxybutyrate and methylmalonic acid, and model every scheme with
+    the overlapping signals and leaves the target. We develop and optimize advanced edited-MRS techniques, design editing schemes for new targets such
+    as β-hydroxybutyrate, and model every scheme with
     density-matrix simulation before it reaches the scanner.
   keywords: [MEGA-PRESS, HERMES, HERCULES, ISTHMUS]
   methods: [J-difference editing, Hadamard encoding, Density-matrix simulation, Out-of-voxel artifact control]
@@ -32,15 +31,14 @@
   title: Sequence & RF pulse design
   icon: pulse
   summary: >-
-    Siemens IDEA pulse-sequence development, GRAPE-optimized RF pulses and
+    Siemens IDEA pulse-sequence development, optimized RF pulses and
     gradient schemes that suppress out-of-voxel artifacts.
   details: >-
     We write and maintain MRS pulse sequences in Siemens IDEA (C++) and the matching ICE
-    reconstruction. Editing and refocusing pulses are designed with optimal-control (GRAPE)
-    methods for sharper selectivity at clinical power limits. Crusher gradients are
+    reconstruction. Editing and refocusing pulses are optimized for sharper selectivity at clinical power limits. Crusher gradients are
     optimized across all coherence-transfer pathways with weighted pathway suppression,
     which removes out-of-voxel echoes while preserving signal from the voxel of interest.
-  keywords: [IDEA, GRAPE, Gradient optimization]
+  keywords: [IDEA, Gradient optimization]
   methods: [Siemens IDEA / ICE, Optimal-control RF pulses, Coherence-transfer-pathway analysis, Crusher gradient optimization]
   figures:
     - file: sequence-optimized.svg
@@ -141,9 +139,7 @@
     Our methods are built to be used in patients. Current targets include drug-resistant
     epilepsy, where we are developing noninvasive measurement of brain ketones to guide
     metabolic therapy; pediatric neuroimaging, including the standardized MRS protocol of
-    the HEALthy Brain and Child Development (HBCD) Study; and inherited metabolic disorders
-    such as methylmalonic acidemia. Normative reference ranges across the lifespan make it
-    possible to judge whether an individual measurement is abnormal.
+    the HEALthy Brain and Child Development (HBCD) Study.
   keywords: [Epilepsy, Pediatrics, Metabolic disease]
-  methods: [Brain ketone (BHB) measurement, Pediatric MRS protocols, Normative reference ranges, Multi-site studies]
+  methods: [Brain ketone (BHB) measurement, Pediatric MRS protocols]
   related: [10.1016/j.dcn.2024.101452, 10.1002/nbm.5300]
