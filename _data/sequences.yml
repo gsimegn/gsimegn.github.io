@@ -1,13 +1,13 @@
 # Edited MRS sequences shown on the Software page.
-# platform: fill in supported scanner software versions (placeholder for now)
+# platform: supported Siemens software versions
 - name: HERMES
   summary: Hadamard-encoded editing of two or more metabolites in one acquisition.
-  platform: To be added
+  platform: VE11C, VE11E, XA30, XA50, XA51, XA60, XA61
 
 - name: HERCULES
   summary: Hadamard-encoded multiplexed editing of GABA, glutathione and further low-concentration metabolites.
-  platform: To be added
+  platform: VE11C, VE11E, XA30, XA50, XA51, XA60, XA61
 
 - name: ISTHMUS
   summary: Short-TE PRESS and HERCULES combined in one acquisition, with dual-TE water references.
-  platform: To be added
+  platform: VE11C, VE11E, XA30, XA50, XA51, XA60, XA61
