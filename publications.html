@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 eyebrow: Publications
 lede: >-
-  Peer-reviewed papers, reviews and book chapters, and our talks and presentations at
+  Peer-reviewed papers, reviews, commentaries and book chapters, and our talks and presentations at
   MRS and MRI meetings.
 ---
 {%- assign lab = site.data.lab -%}
@@ -52,6 +52,7 @@ lede: >-
             <option value="all">All types</option>
             <option value="article">Journal articles</option>
             <option value="review">Reviews</option>
+            <option value="commentary">Commentaries</option>
             <option value="chapter">Book chapters</option>
           </select>
         </label>
@@ -83,7 +84,7 @@ lede: >-
             <p class="pub-venue"><em>{{ pub.venue }}</em>{% if pub.details %} · {{ pub.details }}{% endif %}{% if pub.note %} · <span class="pub-note">{{ pub.note }}</span>{% endif %}</p>
           </div>
           <div class="pub-links">
-            {%- if ptype == 'review' %}<span class="tag tag-type">Review</span>{% elsif ptype == 'chapter' %}<span class="tag tag-type">Chapter</span>{% endif %}
+            {%- if ptype == 'review' %}<span class="tag tag-type">Review</span>{% elsif ptype == 'chapter' %}<span class="tag tag-type">Chapter</span>{% elsif ptype == 'commentary' %}<span class="tag tag-type">Commentary</span>{% endif %}
             {%- for t in pub.topics %}{% include pub-tag.html topic=t %}{% endfor %}
             {%- if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI {% include icon.html name="external" %}</a>{% elsif pub.url %}<a href="{{ pub.url }}">Link {% include icon.html name="external" %}</a>{% endif %}
             {%- if pub.code %}<a href="{{ pub.code }}">Code {% include icon.html name="code" %}</a>{% endif %}
