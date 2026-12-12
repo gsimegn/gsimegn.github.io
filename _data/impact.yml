@@ -1,8 +1,9 @@
 # Headline numbers on the home page. Replace "—" with real values.
+# value: auto-publications fills in the current number of publications.
 - value: "—"
   label: Research sites running our sequences
-- value: "—"
-  label: Peer-reviewed publications
+- value: auto-publications   # counted automatically from _data/publications.yml
+  label: Publications
 - value: "—"
   label: Open-source tools and sequences
 - value: "—"
