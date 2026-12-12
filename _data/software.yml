@@ -3,9 +3,8 @@
   featured: true
   language: C++ / IDEA
   description: >-
-    MEGA-PRESS, HERMES, HERCULES and ISTHMUS implementations for Siemens
-    scanners, disseminated to more than 100 research sites worldwide.
-  tags: [MEGA-PRESS, HERMES, HERCULES, ISTHMUS]
+    HERMES, HERCULES and ISTHMUS implementations for Siemens scanners, disseminated to more than 100 research sites worldwide.
+  tags: [HERMES, HERCULES, ISTHMUS]
   link_label: Request the sequences
   link: "mailto:gsimegn1@jh.edu?subject=Edited%20MRS%20sequence%20request"
 

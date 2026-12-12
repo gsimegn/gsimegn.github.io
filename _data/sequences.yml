@@ -1,9 +1,5 @@
 # Edited MRS sequences shown on the Software page.
 # platform: fill in supported scanner software versions (placeholder for now)
-- name: MEGA-PRESS
-  summary: J-difference editing of a single target metabolite, such as GABA or glutathione.
-  platform: To be added
-
 - name: HERMES
   summary: Hadamard-encoded editing of two or more metabolites in one acquisition.
   platform: To be added
