@@ -10,11 +10,13 @@ lede: >-
 {%- assign lab = site.data.lab -%}
 {%- capture pi_bold -%}<strong>{{ lab.pi_cite }}</strong>{%- endcapture -%}
 {%- assign n_total = site.data.publications.size -%}
-{%- assign n_first = 0 -%}{%- assign n_mrs = 0 -%}{%- assign n_ml = 0 -%}
+{%- assign n_first = 0 -%}{%- assign n_mrs = 0 -%}{%- assign n_mri = 0 -%}{%- assign n_cest = 0 -%}{%- assign n_ml = 0 -%}
 {%- for pub in site.data.publications -%}
   {%- assign a0 = pub.authors | split: ',' | first | strip -%}
   {%- if a0 == lab.pi_cite %}{% assign n_first = n_first | plus: 1 %}{% endif -%}
   {%- if pub.topics contains 'mrs' %}{% assign n_mrs = n_mrs | plus: 1 %}{% endif -%}
+  {%- if pub.topics contains 'mri' %}{% assign n_mri = n_mri | plus: 1 %}{% endif -%}
+  {%- if pub.topics contains 'cest' %}{% assign n_cest = n_cest | plus: 1 %}{% endif -%}
   {%- if pub.topics contains 'ml' %}{% assign n_ml = n_ml | plus: 1 %}{% endif -%}
 {%- endfor -%}
 
@@ -24,7 +26,9 @@ lede: >-
   <div class="container pub-stats-grid">
     <div><span class="impact-value">{{ n_total }}</span><span class="impact-label">Publications</span></div>
     <div><span class="impact-value">{{ n_first }}</span><span class="impact-label">First-author</span></div>
-    <div><span class="impact-value">{{ n_mrs }}</span><span class="impact-label">MRS &amp; MRI</span></div>
+    <div><span class="impact-value">{{ n_mrs }}</span><span class="impact-label">MRS</span></div>
+    <div><span class="impact-value">{{ n_mri }}</span><span class="impact-label">MRI</span></div>
+    <div><span class="impact-value">{{ n_cest }}</span><span class="impact-label">CEST MRI</span></div>
     <div><span class="impact-value">{{ n_ml }}</span><span class="impact-label">Machine learning</span></div>
     <div><span class="impact-value">{{ site.data.presentations.size }}</span><span class="impact-label">MRS/MRI talks</span></div>
   </div>
@@ -41,7 +45,9 @@ lede: >-
       </label>
       <div class="filter" role="group" aria-label="Topic" data-pub-topic>
         <button type="button" class="is-active" data-value="all">All</button>
-        <button type="button" data-value="mrs">MRS &amp; MRI</button>
+        <button type="button" data-value="mrs">MRS</button>
+        <button type="button" data-value="mri">MRI</button>
+        <button type="button" data-value="cest">CEST MRI</button>
         <button type="button" data-value="ml">Machine learning</button>
         <button type="button" data-value="biomed">Biomedical</button>
       </div>
