@@ -22,6 +22,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - EDITING.md
   - .gitignore
   - vendor
   - node_modules
