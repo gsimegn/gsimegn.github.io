@@ -287,6 +287,8 @@ p { margin: 0; }
 .tag { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: .06em; padding: 3px 8px; border-radius: 6px; }
 .tag-mrs { background: #E0F7FB; color: #0E7490; }
 .tag-ml { background: #FDF1DC; color: var(--amber-700); }
+.tag-mri { background: #EDE9FE; color: #6D28D9; }
+.tag-cest { background: #DCFCE7; color: #15803D; }
 
 /* ---------- Software ---------- */
 .soft-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -451,11 +453,11 @@ p { margin: 0; }
 /* ---------- Publications page ---------- */
 .pub-stats { background: var(--bg-deep); color: var(--text-on-dark); padding: 0 0 56px; }
 .pub-stats-grid {
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(7, 1fr);
   border: 1px solid var(--line-dark); border-radius: var(--radius);
   background: linear-gradient(180deg, rgba(16,26,46,.9), rgba(11,18,32,.95));
 }
-.pub-stats-grid > div { padding: 22px 26px; display: flex; flex-direction: column; gap: 6px; }
+.pub-stats-grid > div { padding: 22px 20px; display: flex; flex-direction: column; gap: 6px; }
 .pub-stats-grid > div + div { border-left: 1px solid var(--line-dark); }
 .pub-toolbar {
   display: grid; grid-template-columns: 1fr auto; gap: 14px 20px; align-items: center;
@@ -606,9 +608,9 @@ p { margin: 0; }
   .seq-grid { grid-template-columns: repeat(2, 1fr); }
   .tool-grid { grid-template-columns: repeat(2, 1fr); }
   .seq-banner { flex-direction: column; align-items: flex-start; }
-  .pub-stats-grid { grid-template-columns: repeat(3, 1fr); }
-  .pub-stats-grid > div:nth-child(4) { border-left: 0; }
-  .pub-stats-grid > div:nth-child(n+4) { border-top: 1px solid var(--line-dark); }
+  .pub-stats-grid { grid-template-columns: repeat(4, 1fr); }
+  .pub-stats-grid > div:nth-child(5) { border-left: 0; }
+  .pub-stats-grid > div:nth-child(n+5) { border-top: 1px solid var(--line-dark); }
   .pub-year-group { grid-template-columns: 1fr; gap: 0; }
   .pub-year-heading { position: static; padding-top: 16px; }
   .member-grid { grid-template-columns: repeat(2, 1fr); }
