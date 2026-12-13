@@ -1,5 +1,5 @@
 # Publications, newest first.
-# topics: mrs (MR spectroscopy / MRI methods), ml (machine & deep learning), biomed (other biomedical engineering)
+# topics: mrs (MR spectroscopy), mri (MR imaging), cest (CEST MRI), ml (machine & deep learning), biomed (other biomedical engineering)
 # type:   article (default), review, commentary, chapter
 # selected: true  -> shown on the home page
 # note:   optional short remark (e.g. shared first author)
@@ -77,7 +77,7 @@
   details: "15(5):3807–3823"
   year: 2025
   doi: 10.21037/qims-24-1870
-  topics: [mrs]
+  topics: [mri]
   selected: true
 
 - title: Metabolite T2 relaxation times decrease across the adult lifespan in a large multi-site cohort
@@ -94,7 +94,7 @@
   details: "38(1):e5300"
   year: 2025
   doi: 10.1002/nbm.5300
-  topics: [mrs]
+  topics: [mrs, mri]
   selected: true
 
 - title: "Motion and magnetic field inhomogeneity correction techniques for chemical exchange saturation transfer (CEST) MRI: a contemporary review"
@@ -104,7 +104,7 @@
   year: 2025
   doi: 10.1002/nbm.5294
   type: review
-  topics: [mrs]
+  topics: [cest]
   selected: true
 
 - title: "Optimized brain tumor segmentation for resource constrained settings: VGG-infused U-Net approach"
@@ -113,7 +113,7 @@
   year: 2025
   doi: 10.1007/978-3-031-79103-1_2
   type: chapter
-  topics: [ml, mrs]
+  topics: [mri, ml]
   selected: true
 
 - title: Cervical cancer histopathological image classification using imbalanced domain learning
@@ -141,7 +141,7 @@
   doi: 10.1093/psyrad/kkae013
   type: review
   note: Shared first author
-  topics: [mrs]
+  topics: [mrs, mri]
 
 - title: "Quantifying brain development in the HEALthy Brain and Child Development (HBCD) Study: the magnetic resonance imaging and spectroscopy protocol"
   authors: Dean DC 3rd, Tisdall MD, Wisnowski JL, … Simegn GL, … Fair DA, Smyser CD, Elison JT; HBCD MRI Working Group
@@ -374,7 +374,7 @@
   details: "51:621–640"
   year: 2020
   doi: 10.1007/s00723-020-01208-y
-  topics: [mrs]
+  topics: [cest]
 
 # ---------------- 2019 ----------------
 - title: Repeatability and reproducibility of prospective motion- and shim-corrected 2D glycoCEST MRI
@@ -383,7 +383,7 @@
   details: "9(10):1674–1685"
   year: 2019
   doi: 10.21037/qims.2019.09.15
-  topics: [mrs]
+  topics: [cest]
 
 - title: Real-time simultaneous shim and motion measurement and correction in glycoCEST MRI using double volumetric navigators (DvNavs)
   authors: Simegn GL, van der Kouwe AJ, Robertson FC, Meintjes EM, Alhamud A
@@ -391,7 +391,7 @@
   details: "81(4):2600–2613"
   year: 2019
   doi: 10.1002/mrm.27597
-  topics: [mrs]
+  topics: [cest]
   selected: true
 
 - title: Digital postpartum hemorrhage management device (DPHMD)
